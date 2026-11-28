@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Bulb Connect: Puzzle Games</title>
+<meta name="description" content="Privacy Policy for Bulb Connect: Puzzle Games, an Android puzzle game. Explains what the game stores on your device and what Google AdMob and Google Play Billing collect.">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b1f6e'/%3E%3Cpath d='M32 10a16 16 0 0 0-9 29.2V45h18v-5.8A16 16 0 0 0 32 10z' fill='%23f5c542'/%3E%3Crect x='24' y='48' width='16' height='5' rx='2.5' fill='%23f5c542'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #faf8fd;
+    --surface: #ffffff;
+    --surface-2: #f3eefb;
+    --text: #1f1a2b;
+    --muted: #5b5470;
+    --border: #e4dcf1;
+    --accent: #5b2fa8;
+    --accent-strong: #3b1f6e;
+    --gold: #b8860b;
+    --gold-bg: #fff6dc;
+    --link: #5025a0;
+    --focus: #f0b429;
+    --warn-bg: #fff1c7;
+    --warn-text: #5c3d00;
+    --warn-border: #e8b931;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(40, 20, 80, .06), 0 6px 20px rgba(40, 20, 80, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14101d;
+      --surface: #1c1728;
+      --surface-2: #251e35;
+      --text: #ece8f5;
+      --muted: #b3abc8;
+      --border: #342b48;
+      --accent: #b99cf2;
+      --accent-strong: #d9c8ff;
+      --gold: #f5c542;
+      --gold-bg: #2e2513;
+      --link: #c7b0ff;
+      --warn-bg: #3a2c08;
+      --warn-text: #ffe39a;
+      --warn-border: #a37b12;
+      --shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14101d;
+    --surface: #1c1728;
+    --surface-2: #251e35;
+    --text: #ece8f5;
+    --muted: #b3abc8;
+    --border: #342b48;
+    --accent: #b99cf2;
+    --accent-strong: #d9c8ff;
+    --gold: #f5c542;
+    --gold-bg: #2e2513;
+    --link: #c7b0ff;
+    --warn-bg: #3a2c08;
+    --warn-text: #ffe39a;
+    --warn-border: #a37b12;
+    --shadow: none;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+
+  .skip {
+    position: absolute; left: 16px; top: -60px;
+    background: var(--surface); color: var(--text);
+    padding: 10px 16px; border-radius: 8px; z-index: 10;
+    box-shadow: var(--shadow);
+  }
+  .skip:focus { top: 12px; }
+
+  header.hero {
+    background: linear-gradient(135deg, #2a1452 0%, #3b1f6e 55%, #4b2a86 100%);
+    color: #fff;
+    padding: 40px 16px 44px;
+  }
+  .hero-inner { max-width: 1120px; margin: 0 auto; display: flex; gap: 20px; align-items: center; }
+  .hero svg { flex: none; width: 64px; height: 64px; }
+  .eyebrow { margin: 0; font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; color: #f5d77a; font-weight: 700; }
+  .hero h1 { margin: 2px 0 6px; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.15; letter-spacing: -.01em; }
+  .hero .dates { margin: 0; color: #ddd2f5; font-size: .95rem; }
+
+  .layout {
+    max-width: 1120px; margin: 0 auto; padding: 28px 16px 56px;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px;
+  }
+  @media (min-width: 960px) {
+    .layout { grid-template-columns: 280px minmax(0, 1fr); gap: 40px; padding-top: 36px; }
+    nav.toc { position: sticky; top: 20px; align-self: start; max-height: calc(100vh - 40px); overflow-y: auto; }
+  }
+
+  nav.toc {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 18px 18px 14px; box-shadow: var(--shadow);
+  }
+  nav.toc h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin: 0 0 8px; }
+  nav.toc ol { margin: 0; padding-left: 1.5em; font-size: .95rem; line-height: 1.5; }
+  nav.toc li { margin: 6px 0; padding-left: 2px; }
+  nav.toc li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+  nav.toc a { text-decoration: none; color: var(--text); }
+  nav.toc a:hover { color: var(--link); text-decoration: underline; }
+
+  main { min-width: 0; }
+  .summary {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 18px 22px; margin-bottom: 8px;
+  }
+  .summary h2 { margin: 0 0 6px; font-size: 1.1rem; border: 0; padding: 0; }
+  .summary ul { margin: 0; padding-left: 1.2em; }
+  .summary li { margin: 4px 0; }
+
+  section { scroll-margin-top: 20px; padding-top: 12px; }
+  main h2 {
+    font-size: 1.45rem; line-height: 1.3; margin: 34px 0 12px;
+    padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--accent-strong);
+  }
+  main h2 .num { color: var(--gold); font-variant-numeric: tabular-nums; margin-right: .35em; }
+  main h3 { font-size: 1.1rem; margin: 24px 0 6px; }
+  main p, main li { max-width: 72ch; }
+  main ul { padding-left: 1.25em; }
+  main li { margin: 6px 0; }
+  strong { font-weight: 650; }
+
+  .callout {
+    border-left: 4px solid var(--gold); background: var(--gold-bg);
+    padding: 12px 16px; border-radius: 0 10px 10px 0; margin: 16px 0; max-width: 72ch;
+  }
+  .callout p { margin: 0; }
+
+  .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; line-height: 1.5; }
+  caption { text-align: left; padding: 10px 14px; font-weight: 650; color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-top: 1px solid var(--border); }
+  thead th { background: var(--surface-2); font-weight: 650; }
+  code { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: .86em; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; overflow-wrap: anywhere; }
+
+  .placeholder {
+    background: var(--warn-bg); color: var(--warn-text);
+    border: 1px dashed var(--warn-border); border-radius: 6px;
+    padding: 1px 6px; font-weight: 650;
+  }
+
+  footer {
+    border-top: 1px solid var(--border); background: var(--surface);
+    padding: 26px 16px 34px; color: var(--muted); font-size: .93rem;
+  }
+  .footer-inner { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 8px 28px; justify-content: space-between; }
+  footer p { margin: 4px 0; }
+  footer a { color: var(--link); }
+
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    .hero-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .hero svg { width: 52px; height: 52px; }
+    main h2 { font-size: 1.28rem; }
+    th, td { padding: 9px 10px; }
+  }
+
+  @media print {
+    header.hero { background: none; color: #000; padding: 0 0 12px; }
+    .hero .eyebrow, .hero .dates { color: #333; }
+    nav.toc, .skip { display: none; }
+    .layout { display: block; padding: 0; }
+    a { color: #000; }
+    main h2 { color: #000; break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to the policy</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+      <rect width="64" height="64" rx="16" fill="#ffffff" fill-opacity=".12"/>
+      <path d="M32 10a16 16 0 0 0-9 29.2V45h18v-5.8A16 16 0 0 0 32 10z" fill="#f5c542"/>
+      <path d="M27 30l5-6 5 6" fill="none" stroke="#3b1f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="24" y="48" width="16" height="5" rx="2.5" fill="#f5c542"/>
+    </svg>
+    <div>
+      <p class="eyebrow">Bulb Connect: Puzzle Games</p>
+      <h1>Privacy Policy</h1>
+      <p class="dates">Last updated: <time datetime="2026-11-28">28 November 2026</time> · Applies to the Android app on Google Play</p>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">Contents</h2>
+    <ol>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#information-we-collect">Information We Collect</a></li>
+      <li><a href="#collected-automatically">Information Collected Automatically</a></li>
+      <li><a href="#advertising">Advertising and Google AdMob</a></li>
+      <li><a href="#purchases">In-App Purchases and Google Play Billing</a></li>
+      <li><a href="#local-storage">Game Progress and Local Storage</a></li>
+      <li><a href="#third-party-services">Third-Party Services</a></li>
+      <li><a href="#how-we-use">How We Use Information</a></li>
+      <li><a href="#sharing">Information Sharing</a></li>
+      <li><a href="#retention-security">Data Retention and Security</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#your-rights">User Privacy Rights</a></li>
+      <li><a href="#international">International Data Transfers</a></li>
+      <li><a href="#changes">Changes to This Privacy Policy</a></li>
+      <li><a href="#contact">Contact Information</a></li>
+    </ol>
+  </nav>
+
+  <main id="content" tabindex="-1">
+    <div class="summary" role="note" aria-labelledby="summary-title">
+      <h2 id="summary-title">The short version</h2>
+      <ul>
+        <li><strong>No account and no developer servers.</strong> The game does not send your progress, your player name or any other information to us.</li>
+        <li><strong>Your progress stays on your device.</strong> Levels, stars, settings, your profile and your Premium purchase record are saved locally.</li>
+        <li><strong>Ads are provided by Google AdMob.</strong> Google collects device information, such as your advertising ID and IP address, to show and measure ads.</li>
+        <li><strong>Purchases go through Google Play.</strong> Google handles your payment details; we never see them.</li>
+        <li><strong>Premium removes every ad.</strong> After a verified Premium purchase, the game no longer requests or shows ads.</li>
+      </ul>
+    </div>
+
+    <section id="introduction" aria-labelledby="h-introduction">
+      <h2 id="h-introduction"><span class="num">1.</span>Introduction</h2>
+      <p>This Privacy Policy explains how <strong>Bulb Connect: Puzzle Games</strong> (“Bulb Connect”, “the game” or “the app”) handles information. Bulb Connect is a circuit puzzle game for Android, distributed through Google Play. In this policy, “we”, “us” and “our” mean the developer of Bulb Connect.</p>
+      <p>Bulb Connect has <strong>200 Normal levels</strong>, which are free to play and supported by ads, and <strong>300 Premium levels</strong>, which you unlock with an optional one-time purchase.</p>
+      <p>This policy separates two kinds of handling:</p>
+      <ul>
+        <li><strong>What the game itself does:</strong> it saves your progress and preferences on your device.</li>
+        <li><strong>What third parties do:</strong> Google provides advertising (Google AdMob) and payments (Google Play Billing). These services collect and process information under their own privacy policies, linked below.</li>
+      </ul>
+      <p>By using Bulb Connect, you acknowledge the practices described in this policy. If you do not agree with them, please do not use the game.</p>
+    </section>
+
+    <section id="information-we-collect" aria-labelledby="h-information-we-collect">
+      <h2 id="h-information-we-collect"><span class="num">2.</span>Information We Collect</h2>
+      <p>Bulb Connect has no sign-in or user accounts, and we do not operate servers for the game. The game does not transmit information to us. In practice, this means we do not receive your name, email address, phone number, contacts, photos, files, precise location or game progress.</p>
+      <h3>Information you choose to enter</h3>
+      <ul>
+        <li><strong>Player name (optional).</strong> You can replace the default name (“Player”) with a name of up to 16 characters. You do not have to use your real name. The name is stored only on your device and is never sent to us.</li>
+        <li><strong>Avatar choice.</strong> You pick from avatar designs built into the game. The game does not access your photos or camera.</li>
+      </ul>
+      <h3>Information you send us</h3>
+      <p>If you contact us, for example by email, we receive the information you include, such as your email address and your message. We use it only to respond to you.</p>
+    </section>
+
+    <section id="collected-automatically" aria-labelledby="h-collected-automatically">
+      <h2 id="h-collected-automatically"><span class="num">3.</span>Information Collected Automatically</h2>
+      <p><strong>The game itself</strong> does not include analytics, crash-reporting or tracking tools of its own. It does not collect usage statistics for us.</p>
+      <p><strong>Google’s software in the game does collect information automatically:</strong></p>
+      <ul>
+        <li><strong>The Google Mobile Ads SDK</strong> (Google AdMob) collects:
+          <ul>
+            <li>your device’s IP address, which may be used to estimate its general location;</li>
+            <li>interactions such as app launches, taps and ad views;</li>
+            <li>diagnostic and performance information;</li>
+            <li>device identifiers: the Android advertising ID, the app set ID and, if applicable, other identifiers related to accounts signed in on the device.</li>
+          </ul>
+          Google states that it uses this information for advertising, analytics and fraud prevention, and that it is encrypted in transit. See <a href="#advertising">Advertising and Google AdMob</a>.</li>
+        <li><strong>Google Play Billing and Google Play services</strong> process the information needed to load the Premium product, complete payments and confirm purchases. See <a href="#purchases">In-App Purchases and Google Play Billing</a>.</li>
+      </ul>
+      <h3>Android permissions</h3>
+      <p>The Android version of the game declares the following permissions. Most are added automatically by the Google advertising and billing libraries.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Permissions and why they are used</caption>
+          <thead><tr><th scope="col">Permission</th><th scope="col">Purpose</th></tr></thead>
+          <tbody>
+            <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Connecting to Google to load ads and to Google Play for purchases.</td></tr>
+            <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Lets the Google Mobile Ads SDK read the Android advertising ID.</td></tr>
+            <tr><td><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code></td><td>Android Privacy Sandbox advertising features that the Google Mobile Ads SDK can use, where your device supports them.</td></tr>
+            <tr><td><code>com.android.vending.BILLING</code></td><td>Purchasing and restoring Premium through Google Play.</td></tr>
+            <tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Added by Google’s libraries for background tasks they need.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The game does <strong>not</strong> request access to your location, contacts, camera, microphone, photos, files, phone or SMS.</p>
+    </section>
+
+    <section id="advertising" aria-labelledby="h-advertising">
+      <h2 id="h-advertising"><span class="num">4.</span>Advertising and Google AdMob</h2>
+      <p>Normal play is free and supported by ads from <strong>Google AdMob</strong>, which is provided by Google LLC. Without Premium, you may see:</p>
+      <ul>
+        <li><strong>banner ads</strong> on the gameplay screen of Normal levels;</li>
+        <li>occasional full-screen <strong>interstitial ads</strong> at natural breaks between levels.</li>
+      </ul>
+      <p>Google chooses which ads appear. Your device sends ad requests directly to Google, and the game does not send Google any of your game data or your player name.</p>
+      <h3>Personalized ads</h3>
+      <p>The game does not restrict ad personalization. Depending on your device settings, your Google account settings and the law where you live, Google may use your advertising ID and other information to show you personalized ads.</p>
+      <p>The game does not currently show its own consent message for advertising. You can control ad personalization yourself:</p>
+      <ul>
+        <li><strong>Reset or delete your advertising ID</strong> in your Android settings (on many devices: <em>Settings › Privacy › Ads</em>, or <em>Settings › Google › Ads</em>). When the advertising ID is deleted, apps cannot use it for personalized ads.</li>
+        <li><strong>Manage the ads Google shows you</strong> in <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>.</li>
+      </ul>
+      <h3>More from Google</h3>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses information for advertising</a></li>
+        <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google Mobile Ads SDK data disclosure</a></li>
+      </ul>
+      <div class="callout"><p><strong>Premium removes all ads.</strong> After your Premium purchase is verified, the game stops requesting and showing banner and interstitial ads everywhere in the game. It does this for as long as the purchase remains valid.</p></div>
+    </section>
+
+    <section id="purchases" aria-labelledby="h-purchases">
+      <h2 id="h-purchases"><span class="num">5.</span>In-App Purchases and Google Play Billing</h2>
+      <h3>What Premium is</h3>
+      <p><strong>Premium</strong> is an optional <strong>one-time purchase</strong>, not a subscription. It gives <strong>lifetime access</strong> to:</p>
+      <ul>
+        <li>the <strong>300 Premium levels</strong>, a separate collection from the 200 Normal levels;</li>
+        <li>an <strong>ad-free experience throughout the entire game</strong>: no banner ads and no interstitial ads.</li>
+      </ul>
+      <p>The price is set and shown by Google Play in your local currency.</p>
+      <h3>Who handles your payment</h3>
+      <p>All purchases are processed by <strong>Google Play</strong>. Google collects and handles your payment method, billing details and Google account information under its own terms and privacy policy. <strong>We never receive your card number or other payment details.</strong></p>
+      <h3>What the game receives</h3>
+      <p>When you buy or restore Premium, Google Play gives the game a purchase record. The record contains:</p>
+      <ul>
+        <li>the product, order number and purchase time;</li>
+        <li>the purchase state;</li>
+        <li>a purchase token;</li>
+        <li>a digital signature from Google Play.</li>
+      </ul>
+      <p>The game handles this record as follows:</p>
+      <ul>
+        <li>It checks the signature, so that Premium unlocks only for a genuine purchase.</li>
+        <li>It confirms (acknowledges) the purchase with Google Play.</li>
+        <li>It saves the record <strong>on your device</strong>, so Premium keeps working and is checked again each time the game starts.</li>
+      </ul>
+      <p>The game does not send this record to us or to anyone other than Google Play.</p>
+      <p>As the seller, we can see transaction records for our app in the Google Play Console, such as order numbers, dates, products and amounts. We use these only for accounting, refunds and support.</p>
+      <h3>Restoring Premium, and refunds</h3>
+      <ul>
+        <li><strong>Restoring:</strong> Premium is linked to the Google account you bought it with. Each time the game starts, it asks Google Play for your existing purchases. On a new device or after reinstalling, you can also tap <em>Restore purchase</em> on the Premium screen.</li>
+        <li><strong>Refunds:</strong> refunds are handled under <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play’s refund policies</a>. If a purchase is refunded or revoked, Premium is removed the next time the game confirms your purchases with Google Play.</li>
+      </ul>
+      <p>See also the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a> and the <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>.</p>
+    </section>
+
+    <section id="local-storage" aria-labelledby="h-local-storage">
+      <h2 id="h-local-storage"><span class="num">6.</span>Game Progress and Local Storage</h2>
+      <p>The game saves the following in your device’s app storage (Android <code>SharedPreferences</code>):</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Information saved on your device</caption>
+          <thead><tr><th scope="col">What</th><th scope="col">Details</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Level progress</th><td>Unlocked levels, stars and best move counts, for Normal and Premium levels separately.</td></tr>
+            <tr><th scope="row">Player profile</th><td>Optional player name and avatar choice; play statistics (moves, hints, undos, restarts, completions, streaks); achievements with the dates you unlocked them; a short history of recently completed levels.</td></tr>
+            <tr><th scope="row">Settings</th><td>Sound on or off and volume, vibration (haptics) and reduced motion.</td></tr>
+            <tr><th scope="row">Ad pacing</th><td>A count of play sessions and whether an interstitial ad is due. These are used only to space out ads. They are not shared and are not used once you own Premium.</td></tr>
+            <tr><th scope="row">Premium purchase record</th><td>The Google Play purchase record and signature described in <a href="#purchases">section 5</a>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The game does not upload this information to us. Game sounds are played from files built into the app.</p>
+      <h3>Device backups</h3>
+      <p>If you have turned on backup for your Android device, Android may include the game’s saved data in your device backup to your Google account, and restore it on a new device. Google handles these backups under its own policies. See <a href="https://developer.android.com/guide/topics/data/autobackup" rel="noopener">Android Auto Backup</a>.</p>
+      <h3>Deleting your game data</h3>
+      <p>You can delete everything the game has saved at any time. Either clear the game’s storage (<em>Settings › Apps › Bulb Connect › Storage › Clear storage</em>) or uninstall the game. This permanently erases your progress and profile.</p>
+      <p>A Premium purchase is not lost this way. It stays linked to your Google account and can be restored.</p>
+    </section>
+
+    <section id="third-party-services" aria-labelledby="h-third-party-services">
+      <h2 id="h-third-party-services"><span class="num">7.</span>Third-Party Services</h2>
+      <p>Bulb Connect uses the following third-party services. Each one collects and processes information under its own privacy policy, and we do not control their practices.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Third-party services in Bulb Connect</caption>
+          <thead><tr><th scope="col">Service</th><th scope="col">Provider</th><th scope="col">Used for</th><th scope="col">Privacy information</th></tr></thead>
+          <tbody>
+            <tr>
+              <th scope="row">Google AdMob (Google Mobile Ads SDK)</th>
+              <td>Google LLC</td>
+              <td>Banner and interstitial ads in the free version</td>
+              <td><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>; <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">SDK data disclosure</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Google Play Billing</th>
+              <td>Google LLC</td>
+              <td>Buying and restoring Premium</td>
+              <td><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>; <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Google Play (store and app distribution)</th>
+              <td>Google LLC</td>
+              <td>Downloading, installing and updating the game</td>
+              <td><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>; <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The game is built with Flutter and open-source libraries for local storage and sound playback. These libraries run on your device and do not send information to us or to their authors.</p>
+    </section>
+
+    <section id="how-we-use" aria-labelledby="h-how-we-use">
+      <h2 id="h-how-we-use"><span class="num">8.</span>How We Use Information</h2>
+      <p>Information is used to:</p>
+      <ul>
+        <li>save your progress, profile, achievements and settings on your device;</li>
+        <li>verify a Premium purchase, unlock the Premium levels and turn off all ads for Premium owners;</li>
+        <li>restore Premium on a new device, and remove it if a purchase is refunded or revoked;</li>
+        <li>show ads in the free version and space them out, through Google AdMob;</li>
+        <li>handle refunds and accounting through Google Play;</li>
+        <li>answer you if you contact us.</li>
+      </ul>
+      <p>We do not sell information. We do not build profiles of players.</p>
+      <p>Google uses the information it collects for the purposes described in its own policies, linked in <a href="#third-party-services">section 7</a>.</p>
+    </section>
+
+    <section id="sharing" aria-labelledby="h-sharing">
+      <h2 id="h-sharing"><span class="num">9.</span>Information Sharing</h2>
+      <p>We do not receive your game data, so we have no game data to share or sell. Information does leave your device in these ways:</p>
+      <ul>
+        <li><strong>To Google, for advertising:</strong> the Google Mobile Ads SDK sends the information described in <a href="#advertising">section 4</a> directly to Google. Google may share it with its advertising partners as described in its policies. This stops after a verified Premium purchase, because the game no longer requests ads.</li>
+        <li><strong>To Google Play, for purchases:</strong> Google Play processes payments and purchase records as described in <a href="#purchases">section 5</a>.</li>
+        <li><strong>Legal requirements:</strong> if we hold information, for example an email you sent us, we may disclose it if the law requires it, or to protect rights and safety.</li>
+      </ul>
+    </section>
+
+    <section id="retention-security" aria-labelledby="h-retention-security">
+      <h2 id="h-retention-security"><span class="num">10.</span>Data Retention and Security</h2>
+      <h3>How long information is kept</h3>
+      <ul>
+        <li><strong>On your device:</strong> game data stays until you clear the game’s storage or uninstall the game.</li>
+        <li><strong>Emails you send us:</strong> kept only as long as needed to answer you and handle any follow-up.</li>
+        <li><strong>Held by Google:</strong> Google keeps the information it collects for advertising and payments according to its own retention policies.</li>
+      </ul>
+      <h3>Security</h3>
+      <ul>
+        <li>Premium unlocks only after the purchase’s Google Play signature has been verified.</li>
+        <li>Google states that the Google Mobile Ads SDK encrypts the information it collects in transit, using TLS.</li>
+        <li>Your saved game data is protected by Android’s app sandbox, which keeps other apps from reading it.</li>
+      </ul>
+      <p>No method of storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+    </section>
+
+    <section id="children" aria-labelledby="h-children">
+      <h2 id="h-children"><span class="num">11.</span>Children's Privacy</h2>
+      <p>Bulb Connect is intended for a general audience. It is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+      <p>The game does not ask for a child’s name, age, email address or location. The optional player name stays on the device.</p>
+      <p>Because the free version shows ads from Google AdMob, Google may collect device information as described in <a href="#advertising">section 4</a>. A parent or guardian who has a concern can delete the game’s data as described in <a href="#local-storage">section 6</a>, or contact us.</p>
+    </section>
+
+    <section id="your-rights" aria-labelledby="h-your-rights">
+      <h2 id="h-your-rights"><span class="num">12.</span>User Privacy Rights</h2>
+      <p>Depending on where you live, you may have rights over your personal information, such as the right to:</p>
+      <ul>
+        <li>access, correct or delete it;</li>
+        <li>object to or restrict how it is used;</li>
+        <li>withdraw consent;</li>
+        <li>complain to a data protection authority.</li>
+      </ul>
+      <p>How to use these rights with Bulb Connect:</p>
+      <ul>
+        <li><strong>Data stored by the game:</strong> you control it directly. You can change your player name in the game, and delete all game data by clearing the app’s storage or uninstalling.</li>
+        <li><strong>Advertising data:</strong> reset or delete your advertising ID in your Android settings, manage ads in <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>, and use Google’s own privacy tools described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
+        <li><strong>Purchase and payment data:</strong> handled by Google Play. Your Google account’s privacy settings and Google’s policies apply.</li>
+        <li><strong>Information we hold:</strong> this is limited to emails you have sent us. Contact us to access or delete it, and we will respond within a reasonable time.</li>
+      </ul>
+    </section>
+
+    <section id="international" aria-labelledby="h-international">
+      <h2 id="h-international"><span class="num">13.</span>International Data Transfers</h2>
+      <p>The game does not send data to us, so we do not transfer your game data between countries.</p>
+      <p>Google operates services worldwide. Information collected by Google AdMob and Google Play may be processed in countries other than yours, including the United States, where data protection laws may differ. Google describes the safeguards it uses for international transfers in its <a href="https://policies.google.com/privacy/frameworks" rel="noopener">privacy frameworks</a>.</p>
+    </section>
+
+    <section id="changes" aria-labelledby="h-changes">
+      <h2 id="h-changes"><span class="num">14.</span>Changes to This Privacy Policy</h2>
+      <p>We may update this policy, for example when the game adds features or uses new services. The updated policy will be posted on this page with a new “Last updated” date at the top. Please review this page from time to time.</p>
+      <p>Using the game after an update means you accept the updated policy.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="h-contact">
+      <h2 id="h-contact"><span class="num">15.</span>Contact Information</h2>
+      <p>If you have questions about this Privacy Policy or about how Bulb Connect handles information, please contact the developer:</p>
+      <p><strong>Bulb Connect: Puzzle Games</strong><br>
+      Email: <span class="placeholder">[CONTACT EMAIL — to be added]</span></p>
+      <p>For questions about Google’s handling of information, including ads and payments, please contact Google through the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <p><strong>Bulb Connect: Puzzle Games</strong> · Privacy Policy</p>
+      <p>Last updated <time datetime="2026-11-28">28 November 2026</time></p>
+    </div>
+    <div>
+      <p>Developer contact: <span class="placeholder">[CONTACT EMAIL — to be added]</span></p>
+      <p><a href="#introduction">Back to top</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
